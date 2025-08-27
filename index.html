@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISMT College - Excellence in Education</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2>ISMT College</h2>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#cloud-migration" class="nav-link">Cloud Migration</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Welcome to ISMT College</h1>
+                <p>Excellence in Education, Innovation in Technology</p>
+                <button class="cta-button" onclick="scrollToSection('about')">Learn More</button>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2>About ISMT College</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>ISMT College is a leading educational institution committed to providing quality education and innovative learning experiences. We are currently undergoing a digital transformation by migrating our services to the cloud.</p>
+                        <p>Our partnership with Cloud Pulse Pvt Ltd. ensures that we stay at the forefront of technology while maintaining the highest standards of education.</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>1000+</h3>
+                            <p>Students</p>
+                        </div>
+                        <div class="stat">
+                            <h3>50+</h3>
+                            <p>Faculty Members</p>
+                        </div>
+                        <div class="stat">
+                            <h3>15+</h3>
+                            <p>Years of Excellence</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services">
+            <div class="container">
+                <h2>Our Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">📚</div>
+                        <h3>Academic Programs</h3>
+                        <p>Comprehensive educational programs designed to meet industry standards and student needs.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">💻</div>
+                        <h3>Digital Learning</h3>
+                        <p>Modern e-learning platforms and digital resources for enhanced learning experiences.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🎓</div>
+                        <h3>Student Support</h3>
+                        <p>Comprehensive student support services including counseling and career guidance.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">🔬</div>
+                        <h3>Research Facilities</h3>
+                        <p>State-of-the-art research facilities and laboratories for practical learning.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cloud-migration" class="cloud-migration">
+            <div class="container">
+                <h2>Cloud Migration Journey</h2>
+                <div class="migration-content">
+                    <div class="migration-text">
+                        <h3>Partnering with Cloud Pulse Pvt Ltd.</h3>
+                        <p>ISMT College is embarking on an exciting digital transformation journey by migrating our on-premises servers to the cloud. Our partnership with Cloud Pulse Pvt Ltd., a leading cloud services company based in Kathmandu, Nepal, ensures a smooth and efficient transition.</p>
+                        
+                        <div class="benefits">
+                            <h4>Benefits of Cloud Migration:</h4>
+                            <ul>
+                                <li>Enhanced scalability and flexibility</li>
+                                <li>Improved data security and backup</li>
+                                <li>Cost-effective infrastructure management</li>
+                                <li>Better accessibility for students and faculty</li>
+                                <li>Reduced maintenance overhead</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="migration-timeline">
+                        <h4>Migration Timeline</h4>
+                        <div class="timeline">
+                            <div class="timeline-item completed">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <h5>Phase 1: Analysis</h5>
+                                    <p>Infrastructure assessment and planning</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item in-progress">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <h5>Phase 2: Migration</h5>
+                                    <p>Data and service migration to AWS Cloud</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-content">
+                                    <h5>Phase 3: Optimization</h5>
+                                    <p>Performance tuning and optimization</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+                        <div class="contact-item">
+                            <strong>Address:</strong>
+                            <p>Kathmandu, Nepal</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Phone:</strong>
+                            <p>+977-1-XXXXXXX</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Email:</strong>
+                            <p>info@ismtcollege.edu.np</p>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ISMT College</h3>
+                    <p>Excellence in Education, Innovation in Technology</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Cloud Partner</h4>
+                    <p>Cloud Pulse Pvt Ltd.</p>
+                    <p>Kathmandu, Nepal</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ISMT College. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
